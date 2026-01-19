@@ -70,3 +70,6 @@ The following is a list of free or paid online courses on machine learning, stat
 * [Data Science Machine Learning Course on Scaler](https://www.scaler.com/courses/data-science-machine-learning-course/) - $
 * [LabEx Machine Learning Skill Tree](https://labex.io/skilltrees/ml) - free and $ Hands-on labs
 * [LLM Evaluation with Opik](https://www.comet.com/site/llm-course/) - free Hands-on labs
+* [ML Observability Fundamentals](https://arize.com/ml-observability-fundamentals/) - Introduction to monitoring, debugging, and maintaining ML systems in production. Free.
+* [LLMOps: Building Real-World Applications With Large Language Models](https://www.comet.com/site/llm-course/) - Covers deployment, evaluation, and monitoring of LLM-based systems. Free.
+
